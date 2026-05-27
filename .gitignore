@@ -1,0 +1,8 @@
+node_modules
+playwright-report
+test-results
+storage-state
+.env
+.env.local
+.vscode
+*.log
